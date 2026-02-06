@@ -157,7 +157,7 @@ exports.postUpdateProfile = function(req, res, next) {
 	})
  }
  
- exports.postInfo = function(req, res) {
+ exports.postInfo = function(req, res, next) {
 	User.findById(req.user.id, function(err, user) {
     if (err) {
       return next(err);
